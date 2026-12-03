@@ -227,7 +227,7 @@ IP-CIDR,64.239.56.0/24,no-resolve
 IP-CIDR,65.18.198.0/24,no-resolve
 IP-CIDR,65.52.0.0/14,no-resolve
 IP-CIDR,65.87.129.0/24,no-resolve
-IP-CIDR,65.87.130.0/24,no-resolve
+IP-CIDR,65.87.130.0/23,no-resolve
 IP-CIDR,65.87.132.0/24,no-resolve
 IP-CIDR,66.9.47.0/24,no-resolve
 IP-CIDR,66.45.92.0/24,no-resolve
@@ -281,6 +281,7 @@ IP-CIDR,72.152.0.0/14,no-resolve
 IP-CIDR,74.7.0.0/16,no-resolve
 IP-CIDR,74.116.254.0/23,no-resolve
 IP-CIDR,74.117.19.0/24,no-resolve
+IP-CIDR,74.119.199.0/24,no-resolve
 IP-CIDR,74.123.177.0/24,no-resolve
 IP-CIDR,74.144.0.0/12,no-resolve
 IP-CIDR,74.160.0.0/14,no-resolve
@@ -291,6 +292,7 @@ IP-CIDR,74.224.0.0/14,no-resolve
 IP-CIDR,74.234.0.0/15,no-resolve
 IP-CIDR,74.240.0.0/14,no-resolve
 IP-CIDR,74.248.0.0/15,no-resolve
+IP-CIDR,79.110.162.0/24,no-resolve
 IP-CIDR,79.170.98.0/24,no-resolve
 IP-CIDR,80.247.56.0/24,no-resolve
 IP-CIDR,81.22.128.0/24,no-resolve
@@ -311,7 +313,9 @@ IP-CIDR,91.234.239.0/24,no-resolve
 IP-CIDR,91.242.222.0/24,no-resolve
 IP-CIDR,91.244.200.0/23,no-resolve
 IP-CIDR,91.245.215.0/24,no-resolve
-IP-CIDR,93.94.32.0/21,no-resolve
+IP-CIDR,93.94.32.0/23,no-resolve
+IP-CIDR,93.94.35.0/24,no-resolve
+IP-CIDR,93.94.36.0/22,no-resolve
 IP-CIDR,93.174.64.0/21,no-resolve
 IP-CIDR,94.140.16.0/24,no-resolve
 IP-CIDR,94.143.105.0/24,no-resolve
@@ -659,6 +663,7 @@ IP-CIDR,167.21.152.0/21,no-resolve
 IP-CIDR,167.92.211.0/24,no-resolve
 IP-CIDR,167.92.212.0/24,no-resolve
 IP-CIDR,167.105.0.0/16,no-resolve
+IP-CIDR,167.148.207.0/24,no-resolve
 IP-CIDR,167.162.0.0/16,no-resolve
 IP-CIDR,167.186.0.0/16,no-resolve
 IP-CIDR,167.220.0.0/17,no-resolve
@@ -752,6 +757,7 @@ IP-CIDR,192.46.170.0/24,no-resolve
 IP-CIDR,192.48.225.0/24,no-resolve
 IP-CIDR,192.64.201.0/24,no-resolve
 IP-CIDR,192.65.247.0/24,no-resolve
+IP-CIDR,192.67.217.0/24,no-resolve
 IP-CIDR,192.71.41.0/24,no-resolve
 IP-CIDR,192.80.239.0/24,no-resolve
 IP-CIDR,192.80.246.0/23,no-resolve
@@ -792,6 +798,7 @@ IP-CIDR,193.56.160.0/24,no-resolve
 IP-CIDR,193.134.96.0/24,no-resolve
 IP-CIDR,193.135.41.0/24,no-resolve
 IP-CIDR,193.149.64.0/19,no-resolve
+IP-CIDR,193.150.89.0/24,no-resolve
 IP-CIDR,193.169.247.0/24,no-resolve
 IP-CIDR,193.187.72.0/24,no-resolve
 IP-CIDR,193.189.114.0/23,no-resolve
@@ -839,6 +846,8 @@ IP-CIDR,198.99.146.0/24,no-resolve
 IP-CIDR,198.99.155.0/24,no-resolve
 IP-CIDR,198.105.232.0/22,no-resolve
 IP-CIDR,198.167.255.0/24,no-resolve
+IP-CIDR,198.169.230.0/24,no-resolve
+IP-CIDR,198.181.201.0/24,no-resolve
 IP-CIDR,198.185.5.0/24,no-resolve
 IP-CIDR,198.186.138.0/24,no-resolve
 IP-CIDR,198.186.172.0/24,no-resolve
@@ -872,6 +881,7 @@ IP-CIDR,199.65.243.0/24,no-resolve
 IP-CIDR,199.65.247.0/24,no-resolve
 IP-CIDR,199.65.251.0/24,no-resolve
 IP-CIDR,199.83.78.0/23,no-resolve
+IP-CIDR,199.88.152.0/24,no-resolve
 IP-CIDR,199.103.90.0/23,no-resolve
 IP-CIDR,199.103.122.0/24,no-resolve
 IP-CIDR,199.118.0.0/16,no-resolve
@@ -947,6 +957,7 @@ IP-CIDR,205.143.44.0/23,no-resolve
 IP-CIDR,205.210.7.0/24,no-resolve
 IP-CIDR,206.41.48.0/24,no-resolve
 IP-CIDR,206.63.200.0/22,no-resolve
+IP-CIDR,206.63.232.0/22,no-resolve
 IP-CIDR,206.109.76.0/24,no-resolve
 IP-CIDR,206.130.81.0/24,no-resolve
 IP-CIDR,206.138.168.0/21,no-resolve
@@ -990,8 +1001,7 @@ IP-CIDR,208.91.245.0/24,no-resolve
 IP-CIDR,208.94.120.0/21,no-resolve
 IP-CIDR,208.94.211.0/24,no-resolve
 IP-CIDR,208.103.174.0/24,no-resolve
-IP-CIDR,208.122.60.0/23,no-resolve
-IP-CIDR,208.122.62.0/24,no-resolve
+IP-CIDR,208.122.60.0/22,no-resolve
 IP-CIDR,209.51.100.0/24,no-resolve
 IP-CIDR,209.94.81.0/24,no-resolve
 IP-CIDR,209.127.190.0/24,no-resolve
@@ -1032,6 +1042,7 @@ IP-CIDR,216.238.135.0/24,no-resolve
 IP-CIDR,216.238.141.0/24,no-resolve
 IP-CIDR,217.11.173.0/24,no-resolve
 IP-CIDR,217.71.189.0/24,no-resolve
+IP-CIDR,217.144.47.0/24,no-resolve
 IP-CIDR,217.169.202.0/24,no-resolve
 IP-CIDR,217.176.0.0/16,no-resolve
 IP-CIDR,217.177.96.0/19,no-resolve
@@ -1046,6 +1057,10 @@ IP-CIDR6,2001:3bc0:b10::/44,no-resolve
 IP-CIDR6,2001:4898::/31,no-resolve
 IP-CIDR6,2001:489a::/32,no-resolve
 IP-CIDR6,2401:ef40::/44,no-resolve
+IP-CIDR6,2402:7d80:8880::/45,no-resolve
+IP-CIDR6,2402:7d80:8889::/48,no-resolve
+IP-CIDR6,2402:7d80:888a::/47,no-resolve
+IP-CIDR6,2402:7d80:888c::/46,no-resolve
 IP-CIDR6,2404:f800::/30,no-resolve
 IP-CIDR6,2407:30c0:180::/44,no-resolve
 IP-CIDR6,2601:9200:c000::/44,no-resolve
@@ -1099,10 +1114,11 @@ IP-CIDR6,2a05:e100::/44,no-resolve
 IP-CIDR6,2a05:f500::/44,no-resolve
 IP-CIDR6,2a07:3502:1190::/44,no-resolve
 IP-CIDR6,2a07:54c4:1750::/44,no-resolve
-IP-CIDR6,2a0a:d685:1d0::/48,no-resolve
+IP-CIDR6,2a0a:d685:1d0::/44,no-resolve
 IP-CIDR6,2a0b:9e80:2000::/44,no-resolve
 IP-CIDR6,2a0c:4144:200::/44,no-resolve
 IP-CIDR6,2a0c:61c7:ac0::/44,no-resolve
+IP-CIDR6,2a0d:3c0:1000::/44,no-resolve
 IP-CIDR6,2a0e:b107:27c0::/44,no-resolve
 IP-CIDR6,2a10:dac0:90::/44,no-resolve
 IP-CIDR6,2a12:fc0::/44,no-resolve
