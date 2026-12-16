@@ -1,5 +1,16 @@
 # 原始来源：https://raw.githubusercontent.com/appshubcc/bett-rules/meta/geo/geoip/apple.list
-IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR,17.0.0.0/10,no-resolve
+IP-CIDR,17.64.0.0/13,no-resolve
+IP-CIDR,17.72.0.0/14,no-resolve
+IP-CIDR,17.76.0.0/17,no-resolve
+IP-CIDR,17.76.128.0/18,no-resolve
+IP-CIDR,17.76.192.0/19,no-resolve
+IP-CIDR,17.76.224.0/20,no-resolve
+IP-CIDR,17.77.0.0/16,no-resolve
+IP-CIDR,17.78.0.0/15,no-resolve
+IP-CIDR,17.80.0.0/12,no-resolve
+IP-CIDR,17.96.0.0/11,no-resolve
+IP-CIDR,17.128.0.0/9,no-resolve
 IP-CIDR,57.102.0.0/15,no-resolve
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
