@@ -84,6 +84,7 @@ DOMAIN-SUFFIX,azurecosmos.net
 DOMAIN-SUFFIX,azurecosmosdb.com
 DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -210,6 +211,7 @@ DOMAIN-SUFFIX,ie9.com
 DOMAIN-SUFFIX,imaginecup.pl
 DOMAIN-SUFFIX,ingads.com
 DOMAIN-SUFFIX,insiderdevtour.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,internetexplorer.co
 DOMAIN-SUFFIX,internetexplorer.com
 DOMAIN-SUFFIX,intunewiki.com
@@ -487,6 +489,7 @@ DOMAIN-SUFFIX,vscodeedu.com
 DOMAIN-SUFFIX,wbd.ms
 DOMAIN-SUFFIX,what-fan.net
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
@@ -657,7 +660,6 @@ DOMAIN-SUFFIX,chinacloudapi.cn
 DOMAIN-SUFFIX,chinacloudapp.cn
 DOMAIN-SUFFIX,chinacloudsites.cn
 DOMAIN-SUFFIX,hdinsightservices.cn
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX,management-azure-devices.cn
 DOMAIN-SUFFIX,mcchcdn.com
@@ -697,8 +699,6 @@ DOMAIN-SUFFIX,azchcdnp.com
 DOMAIN-SUFFIX,azchcdnq.com
 DOMAIN-SUFFIX,azchcdnr.com
 DOMAIN-SUFFIX,azchcdns.com
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN-SUFFIX,azure-dns.cn
 DOMAIN-SUFFIX,azure-dns-1.cn
 DOMAIN-SUFFIX,azure-dns-2.cn
@@ -710,6 +710,7 @@ DOMAIN-SUFFIX,azure-dns-7.cn
 DOMAIN-SUFFIX,azure-dns-8.cn
 DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-dns-10.cn
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,bing.com.cn
 DOMAIN-SUFFIX,bingads.com
 DOMAIN-SUFFIX,cn.bing.com

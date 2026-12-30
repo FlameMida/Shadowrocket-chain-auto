@@ -1231,6 +1231,7 @@ DOMAIN-SUFFIX,report.tencentmusic.com
 DOMAIN-SUFFIX,adserviceretry.kglink.cn
 DOMAIN-SUFFIX,adbehavior.ximalaya.com
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
